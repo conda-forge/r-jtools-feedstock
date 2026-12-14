@@ -3,7 +3,7 @@
 
 package:
   name: r-jtools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 50b63b90995ead9eb78cc381f5255ee148ff9fa4ce5543342313719f67c6584a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/

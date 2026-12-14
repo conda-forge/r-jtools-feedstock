@@ -188,5 +188,6 @@ Feedstock Maintainers
 =====================
 
 * [@conda-forge/r](https://github.com/orgs/conda-forge/teams/r/)
+* [@thewchan](https://github.com/thewchan/)
 * [@ukukas](https://github.com/ukukas/)
 
